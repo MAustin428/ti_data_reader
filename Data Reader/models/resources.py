@@ -1,1 +1,0 @@
-# Resource-related queries
